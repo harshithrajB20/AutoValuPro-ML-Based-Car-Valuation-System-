@@ -1,0 +1,2 @@
+Make,Type,Origin,DriveTrain,EngineSize,Cylinders,Horsepower,MPG_City,MPG_Highway,Weight,Wheelbase,Length
+Make_BMW,Type_SUV,Origin_Europe,DriveTrain_Front,10,10,10,10,10,10,10,10
